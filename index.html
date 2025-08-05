@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuria No Se Rompe</title>
+  <style>
+    body {
+      font-family: 'Courier New', monospace;
+      background-color: #fffbe6;
+      color: #2d2d2d;
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+      transition: background-color 1s ease;
+    }
+    h1, h2 {
+      color: #d1495b;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    h2 {
+      font-size: 1.6rem;
+      margin-top: 2rem;
+    }
+    p {
+      line-height: 1.6;
+      margin-bottom: 1.2rem;
+    }
+    blockquote {
+      font-style: italic;
+      background: #ffe4b3;
+      padding: 1rem;
+      border-left: 5px solid #d1495b;
+    }
+    .section {
+      margin-top: 3rem;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 5rem;
+      font-size: 0.9rem;
+      color: #999;
+    }
+    #destruct-button {
+      background-color: #d1495b;
+      color: #fff;
+      border: none;
+      padding: 0.7rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 2rem;
+      display: block;
+    }
+    #destruct-button:hover {
+      background-color: #a83242;
+    }
+    .shake {
+      animation: shake 0.5s ease-in-out infinite;
+    }
+    @keyframes shake {
+      0% { transform: translate(1px, 1px) rotate(0deg); }
+      10% { transform: translate(-1px, -2px) rotate(-1deg); }
+      20% { transform: translate(-3px, 0px) rotate(1deg); }
+      30% { transform: translate(3px, 2px) rotate(0deg); }
+      40% { transform: translate(1px, -1px) rotate(1deg); }
+      50% { transform: translate(-1px, 2px) rotate(-1deg); }
+      60% { transform: translate(-3px, 1px) rotate(0deg); }
+      70% { transform: translate(3px, 1px) rotate(-1deg); }
+      80% { transform: translate(-1px, -1px) rotate(1deg); }
+      90% { transform: translate(1px, 2px) rotate(0deg); }
+      100% { transform: translate(1px, -2px) rotate(-1deg); }
+    }
+    .flames {
+      font-size: 3rem;
+      text-align: center;
+      margin-top: 2rem;
+      animation: flicker 0.6s infinite alternate;
+    }
+    @keyframes flicker {
+      0% { opacity: 1; }
+      100% { opacity: 0.5; }
+    }
+  </style>
+</head>
+<body>
+  <audio id="boom-sound" src="https://freesound.org/data/previews/174/174491_3248244-lq.mp3"></audio>
+
+  <h1>Nuria No Se Rompe</h1>
+  <p>Bienvenida a mi rincón profesional: una mezcla entre manifiesto emocional, grito de guerra laboral, y portafolio sin corbata. Esto no es LinkedIn. Aquí no se finge.</p>
+
+  <div class="section">
+    <h2>✨ Yo soy...</h2>
+    <p>Una profesional en beta permanente, glitch funcional en estructuras obsoletas. No vengo de la perfección: vengo de pegar piezas con empatía, de improvisar como arte y de sostener sin que me lo pidan.</p>
+    <p>Eso era liderazgo. Aunque nadie me puso el título en la firma del correo.</p>
+  </div>
+
+  <div class="section">
+    <h2>🛠️ Yo aporto...</h2>
+    <p>Presencia sin postureo. Atención rara, pero potente. Escucho a niveles subatómicos. Veo patrones, relaciones, fricciones y caminos alternativos mientras otros siguen discutiendo por la slide 23.</p>
+    <p>Traigo estructura, sí. Pero no del tipo que aplasta, sino del que libera.</p>
+  </div>
+
+  <div class="section">
+    <h2>🍕 Yo merezco...</h2>
+    <p>Espacios que no premien solo a quienes gritan más fuerte. Gente que valore procesos, no solo resultados. Que se respete el tiempo, la energía y el derecho a decir: “hoy no.”</p>
+    <p>Merezco una carrera con sentido, y no pienso negociar mi autenticidad para tenerla.</p>
+  </div>
+
+  <div class="section">
+    <h2>🔥 Y hoy declaro...</h2>
+    <p>Que no tengo que parecer una versión PDF de mí misma para ser tomada en serio.</p>
+    <p>Que mis ideas, aunque se salgan del marco, son exactamente lo que hace falta.</p>
+    <p>Y que estoy diseñando mi futuro como me da la gana: con caos estratégico, sensibilidad punk y cafés bien cargados.</p>
+  </div>
+
+  <div class="section">
+    <h2>📖 Storytelling</h2>
+    <blockquote>
+      “Intenté encajar. Me adapté hasta desaparecer. Pero lo que nunca se rompió fue mi capacidad para sostener, escuchar y traducir lo invisible.”
+    </blockquote>
+    <p>Hoy ya no estoy pidiendo sitio. Lo estoy creando. Y si resuena contigo, hablamos.</p>
+  </div>
+
+  <div class="section">
+    <h2>📬 Contacto</h2>
+    <p>¿Un proyecto con alma? ¿Un equipo que no tenga alergia a lo humano? Escribe a <strong>nurianoserompe@protonmail.com</strong> o grita fuerte y espera respuesta astral.</p>
+  </div>
+
+  <div class="section">
+    <h2>💣 Botón de Autodestrucción</h2>
+    <p>Si has llegado hasta aquí y sientes que el sistema no te merece...</p>
+    <button id="destruct-button">Autodestruir este manifiesto</button>
+  </div>
+
+  <div class="footer">
+    © Nuria No Se Rompe. No se aceptan jerarquías absurdas ni reuniones que pudieron ser un meme.
+  </div>
+
+  <script>
+    const boom = document.getElementById("boom-sound");
+    document.getElementById("destruct-button").addEventListener("click", function() {
+      document.body.classList.add("shake");
+      boom.play();
+      setTimeout(() => {
+        document.body.style.backgroundColor = "#000";
+        document.body.innerHTML = "<div class='flames'>🔥🔥🔥</div><h1 style='color:#ffe4b3; text-align:center; margin-top:1rem'>💥 El manifiesto se ha autodestruido por exceso de autenticidad 💥</h1><p style='text-align:center; color:#fff;'>Gracias por tu visita. Vuelve cuando quieras reconstruirlo.</p><div class='flames'>🧱💨🧱</div>";
+      }, 1500);
+    });
+  </script>
+</body>
+</html>
